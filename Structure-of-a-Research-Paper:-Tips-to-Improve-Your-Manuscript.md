@@ -1,4 +1,4 @@
-You’ve spent months or years conducting your academic research. Now it’s time to write your journal article. For some, this can become a daunting task because writing is not their forte. It might become difficult to even start writing. However, once you organize your thoughts and begin writing them down, the overall task will become easier.
+You’ve spent months or years conducting your [academic research](https://www.enago.com/academy/tips-effectively-structure-research-paper/). Now it’s time to write your journal article. For some, this can become a daunting task because writing is not their forte. It might become difficult to even start writing. However, once you organize your thoughts and begin writing them down, the overall task will become easier.
 
 We provide some helpful tips for you here.
 Organize Your Thoughts
